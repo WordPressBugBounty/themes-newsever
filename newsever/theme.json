@@ -109,6 +109,11 @@
             }
         },
         "elements": {
+            "heading": {
+                "typography": {
+                    "fontWeight": "700"
+                }
+            },
             "link": {
                 "typography": {
                     "textDecoration": "none"
